@@ -1,6 +1,6 @@
 # Dilux Lane - Industrial Portfolio
 
-An industrial-portfolio recreation for Dilux Lane: a dark, container-yard hero over a scroll-driven industrial narrative, with about, projects, capabilities, experience, education, contact and resume pages. Authorized concept adaptation.
+An industrial-portfolio recreation for Dilux Lane: a dark, container-yard hero over a scroll-driven industrial narrative, with about, projects, capabilities, experience, education, contact and resume pages. Authorized adaptation.
 
 Live: https://dilux-lane-industrial-portfolio-zyberlane.vercel.app
 
